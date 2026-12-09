@@ -27,12 +27,18 @@ const mdxOptions: MdxOptions = {
 
 export default defineConfig(() => ({
   build: {
+    chunkSizeWarningLimit: 2000,
     rolldownOptions: {
       checks: {
         pluginTimings: false,
       },
     },
     sourcemap: false,
+  },
+  dev: {
+    sourcemap: {
+      css: false,
+    },
   },
   resolve: {
     tsconfigPaths: true,
@@ -43,7 +49,4 @@ export default defineConfig(() => ({
     cloudflare({ viteEnvironment: { name: "ssr" } }),
     reactRouter(),
   ],
-  css: {
-    devSourcemap: false,
-  },
 }));
