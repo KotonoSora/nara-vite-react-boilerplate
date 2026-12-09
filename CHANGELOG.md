@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 4.6.39 (2026-12-09)
+
+- Upgraded dependencies versions
+
+## 4.6.38 (2026-11-18)
+
+- Upgraded dependencies versions
+
 ## 4.6.37 (2026-11-16)
 
 - Upgraded dependencies versions
